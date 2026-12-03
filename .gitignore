@@ -1,0 +1,6 @@
+# RR2018 Client Patches
+dist/
+*.zip
+*.zip.001
+*.zip.002
+
