@@ -1,0 +1,77 @@
+﻿{
+    "schemaVersion":  1,
+    "loader":  {
+                   "version":  "0.1.4",
+                   "files":  [
+                                 {
+                                     "path":  "winhttp.dll",
+                                     "url":  "https://github.com/monkseeyy/RR2018ClientPatches/releases/download/2018.11.16-complex.1/winhttp.dll",
+                                     "sha256":  "8ead17576fb612bbbc76f5917bd1da94be9b4254bf3de250389f3b915500ea42"
+                                 },
+                                 {
+                                     "path":  "ComplexLoader/Mono.Cecil.dll",
+                                     "url":  "https://github.com/monkseeyy/RR2018ClientPatches/releases/download/2018.11.16-complex.1/Mono.Cecil.dll",
+                                     "sha256":  "f66f97866433e688acc3e4cd1e6ef14505f81df6b26dd6215e376767f6f954bc"
+                                 },
+                                 {
+                                     "path":  "ComplexLoader/Mono.Cecil.Pdb.dll",
+                                     "url":  "https://github.com/monkseeyy/RR2018ClientPatches/releases/download/2018.11.16-complex.1/Mono.Cecil.Pdb.dll",
+                                     "sha256":  "447ede1984bb4acd73bd97c0ec57a11c079cee8301c91fb199ca98c1906d3cc4"
+                                 },
+                                 {
+                                     "path":  "ComplexLoader/ComplexLoader.dll",
+                                     "url":  "https://github.com/monkseeyy/RR2018ClientPatches/releases/download/2018.11.16-complex.1/ComplexLoader.dll",
+                                     "sha256":  "19aacf49a2a1a447c9e6f194e8fba7b4f4d26f4d2b0a6c1f0c2966aaee7b2fcd"
+                                 },
+                                 {
+                                     "path":  "ComplexLoader/Mono.Cecil.Mdb.dll",
+                                     "url":  "https://github.com/monkseeyy/RR2018ClientPatches/releases/download/2018.11.16-complex.1/Mono.Cecil.Mdb.dll",
+                                     "sha256":  "411f8ed8c49738fa38a56ed8f991d556227d13602e83186e66ae1c4f821c940b"
+                                 },
+                                 {
+                                     "path":  "ComplexLoader/0Harmony.dll",
+                                     "url":  "https://github.com/monkseeyy/RR2018ClientPatches/releases/download/2018.11.16-complex.1/0Harmony.dll",
+                                     "sha256":  "31992d0c7e368f449e6d293ed739d6ffa2fcde4d25447f66aa37e6e938f574c0"
+                                 },
+                                 {
+                                     "path":  "ComplexLoader/Mono.Cecil.Rocks.dll",
+                                     "url":  "https://github.com/monkseeyy/RR2018ClientPatches/releases/download/2018.11.16-complex.1/Mono.Cecil.Rocks.dll",
+                                     "sha256":  "2e2623319bdc362974a78ea4a43f4893011ec257884d24267f4594142fcd436e"
+                                 },
+                                 {
+                                     "path":  "ComplexLoader/MonoMod.Utils.dll",
+                                     "url":  "https://github.com/monkseeyy/RR2018ClientPatches/releases/download/2018.11.16-complex.1/MonoMod.Utils.dll",
+                                     "sha256":  "a49c85f55158a1813bb6262b5d49f7db7100e3db64887bfdc924ce7b178a9451"
+                                 },
+                                 {
+                                     "path":  "ComplexLoader/MonoMod.RuntimeDetour.dll",
+                                     "url":  "https://github.com/monkseeyy/RR2018ClientPatches/releases/download/2018.11.16-complex.1/MonoMod.RuntimeDetour.dll",
+                                     "sha256":  "0a920c373cd8e8dfd8500520163c92e142ee7e32ab52e2da7884206610228bcf"
+                                 }
+                             ]
+               },
+    "mods":  [
+
+             ],
+    "clientArchive":  {
+                          "version":  "2018.11.16-complex.1",
+                          "totalSizeBytes":  2876263181,
+                          "sha256":  "7C8B6769F56D99A1C7D998A732B0B3A1753FFC75E979D131C8CD702504C18BCD",
+                          "parts":  [
+                                        {
+                                            "index":  1,
+                                            "url":  "https://github.com/monkseeyy/RR2018ClientPatches/releases/download/2018.11.16-complex.1/client-2018.zip.001",
+                                            "sizeBytes":  1932735283,
+                                            "sha256":  "7FE8C8EC7A38B29A840594524669D8C3F5FEC8DD1070F2F88B02E795FBE573C1"
+                                        },
+                                        {
+                                            "index":  2,
+                                            "url":  "https://github.com/monkseeyy/RR2018ClientPatches/releases/download/2018.11.16-complex.1/client-2018.zip.002",
+                                            "sizeBytes":  943527898,
+                                            "sha256":  "0070AE1F4A90FFF14A8BA35C070E3EE0387181C425179881E4F3B6D87F401225"
+                                        }
+                                    ],
+                          "extractTo":  "Client"
+                      },
+    "contentVersion":  "2018.11.16-complex.1"
+}
